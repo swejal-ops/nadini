@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+ <head>
+    <title>Background Color</title>
+
+ </head>
+ <body>
+   <h1>CSS: Cascading Style Sheet</h1>
+   <h2>inline CSS: when style is used as an attribute of a tag</h2>
+    <h1 style="background-color: yellow;">This is first heading</h1>
+    <h1 style="background-color: rgb(255,0,0);">This is second heading</h1>
+    <h1 style="background-color: #ff00ee">This is third heading</h1>
+ </body>
+ </html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<head>
+    <title>JavaScript Basics</title>
+     <script>
+        function multiply(){
+            var len1=parseInt(document.getElementById("t1").value);
+            var bre2=parseInt(document.getElementById("t2").value);
+            var area=len1*bre2;
+        document.getElementById("res").innerHTML="area="+area;
+        }
+    </script>
+</head>
+<body>
+    <h1>area of the rectangle</h1>
+    <form>
+        <table>
+            <tr>
+                <td>length:</td>
+                <td><input type="text" id="t1"></td>
+            </tr>
+            
+            <tr>
+                <td>breadth:</td>
+                <td><input type="text" id="t2"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="button" onclick="multiply()">multiply</button></td>
+            </tr>
+        </table>
+    </form>
+    <h2 id="res"></h2>
+   
+</body>
+</html>

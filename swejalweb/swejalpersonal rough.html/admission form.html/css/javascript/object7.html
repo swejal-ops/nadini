@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>Objects</title>
+</head>
+<body>
+	<script>
+        //Working with multiple objects using constructor function with new keyword
+      function Student(roll,name,beng,eng,maths){ //constructor function
+        this.roll=roll;
+        this.name=name;
+        this.bengali=beng;
+        this.english=eng;
+        this.maths=maths;
+        this.total=function(){
+            return(this.bengali+this.english+this.maths);
+        }
+        this.avg=function(){
+            return(this.total()/3);
+        }
+        this.display=function(){
+            document.write("Roll no: "+this.roll+"<br>");
+            document.write("Name: "+this.name+"<br>");
+            document.write("Bengali: "+this.bengali+"<br>");
+            document.write("English: "+this.english+"<br>");
+            document.write("Maths: "+this.maths+"<br>");
+            document.write("Total marks: "+this.total()+"<br>");
+            document.write("Average marks: "+this.avg()+"<br>");
+        }
+      }
+
+      //creating 1st object
+      var stu1=new Student(12,'Hritika',78,89,95);
+        document.write("<h2>Student 1 details:</h2>");
+        stu1.display();
+        document.write("<hr>");
+        //creating 2nd object
+        var stu2=new Student(15,'Dibyendu',88,79,85);
+        document.write("<h2>Student 2 details:</h2>");
+        stu2.display();
+	</script>
+</body>
+</html>

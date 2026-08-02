@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style> 
+*{
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+.column {
+    flex: 25%;
+    padding: 10px;
+}
+/* On screens that are 900px wide or less, make the columns take up 50% of the width i.e.
+go from 4 columns to 2 columns */
+@media screen and (max-width:900px) {
+    .column {
+        flex: 50%;
+    }
+}
+
+/* On screens that are 600px wide or less, make the columns take up the full width i.e.
+go from 2 columns to 1 column */
+@media screen and (max-width:600px) {
+    .container {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>Media Query</h1>
+<h2>Responsive layout</h2>
+<h3>Media Query is used to create responsive web designing</h3>
+<p>Resize the browser window to see the effect of media query.</p>
+
+<div class="container">
+    <div class="column" style="background-color:#aaa;">
+        <h2>Column 1</h2>
+        <p>First column....</p>
+    </div>
+    
+    <div class="column" style="background-color: #bbb;">
+        <h2>Column 2</h2>
+        <p>Second column....</p>
+    </div>
+    
+    <div class="column" style="background-color: #ccc;">
+        <h2>Column 3</h2>
+        <p>Third column....</p>
+    </div>
+    
+    <div class="column" style="background-color: #ddd;">
+        <h2>Column 4</h2>
+        <p>Fourth column....</p>
+    </div>
+</div>
+</body>
+</html>

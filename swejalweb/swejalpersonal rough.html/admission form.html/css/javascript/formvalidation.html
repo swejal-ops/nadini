@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<head>
+    <title>Form Validation</title>
+    <script>
+        function checkName(){
+            var name = document.forms["myForm"]["fname"].value;
+            if(name == ""){
+                alert("Name must be filled out");
+                return false;
+            }
+            return true;
+        }
+        function checkPhone(){
+            let result = true;
+            var phone = document.forms["myForm"]["phone"].value;
+            if(phone == ""){
+                alert("Phone must be filled out");
+                result=false;
+            }
+            if(phone.length != 10){
+                alert("Phone number must be 10 digits");
+                result=false;
+            }
+            if(isNaN(phone)){
+                alert("Phone number must be numeric");
+                result=false;
+            }
+            return result;
+        }
+        function checkEmail(){
+            var email = document.forms["myForm"]["email"].value;
+            if(email == ""){
+                alert("Email must be filled out");
+                return false;
+            }
+            return true;
+        }
+        function checkPassword(){
+            let result = true;
+            let u=d=sp=space=0;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+            var pass = document.forms["myForm"]["pass"].value;
+            console.log("Password is :"+pass);
+            if(pass == "" || pass == null){
+                alert("Password must be filled out");
+                return false;
+            }
+            if(pass.length < 8){
+                alert("Password must be at least 8 characters long");
+                return false;
+            }
+            for(let i=0; i<pass.length; i++){
+                let ch = pass.charAt(i);
+                if(ch>='A' && ch<='Z')
+                    u++;
+                else if(ch>='0' && ch<='9')
+                    d++;
+                else if(ch>='a' && ch<='z'){
+
+                }
+                else if(ch == ' '){
+                        space++;
+                    }
+                else {
+                        sp++;
+                }
+            }
+
+            if(u==0){
+                alert("Password must contain at least one uppercase letter");
+                result=false;
+            }
+            if(d==0){
+                alert("Password must contain at least one digit");
+                result=false;
+            }
+            if(sp==0){
+                alert("Password must contain at least one special character");
+                result=false;
+            }
+            if(space>0){
+                alert("Password must not contain spaces");
+                result=false;
+            }
+            return result;
+        }
+   function checkGender(){
+    var gender = document.forms["myForm"]["gender"];
+    
+    for(let i=0; i<gender.length; i++){
+        if(gender[i].checked){
+            //alert("You have selected " + gender[i].value);
+            return true;
+        }
+    }
+
+    alert("Gender must be selected");
+    return false;
+}
+
+        function checkCity(){
+            var city = document.forms["myForm"]["city"].value;
+            if(city == ""){
+                alert("City must be selected");
+                return false;
+            }
+            return true;
+                
+        }
+
+        function checkHobby(){
+            var hobby = document.forms["myForm"]["hobby"];
+            let selectedHobbies = [];
+
+            for(let i=0; i<hobby.length; i++){
+                if(hobby[i].checked){
+                    if(hobby[i].value == "other"){
+                        document.getElementById("other").style.display = "block";
+                        let otherHobby = document.getElementById("other").value;
+                        if(otherHobby == ""){
+                            alert("Please specify your other hobby");
+                            return false;
+                        }
+                        selectedHobbies.push(otherHobby);
+                    }
+                    else
+                    selectedHobbies.push(hobby[i].value);
+                }
+            }
+            if(selectedHobbies.length == 0){
+                alert("You have not selected any hobby");
+                return false;
+            }
+            else{
+                alert("You have selected "+selectedHobbies.join(", "));
+                return true;
+            }
+        }
+        function checkAddress(){
+            var address = document.forms["myForm"]["address"].value;
+            if(address == ""){
+                alert("Address must be filled out");
+                return false;
+            }
+            return true;
+        }
+        function validateForm() {
+          return checkName() && checkEmail() && checkPassword() && checkPhone() && checkGender() && checkCity() && checkHobby() && checkAddress();
+        }
+    </script>
+</head>
+<body>
+    <h2>Form Validation</h2>
+    <form name="myForm" onsubmit="return validateForm()">
+        <table>
+            <tr>
+                <td><span style="color:red;">*</span></span>Name:</td>
+                <td><input type="text" name="fname"></td>
+            </tr>
+            
+            <tr>
+                <td><span style="color:red;">*</span>Password:</td>
+                <td><input type="password" id="pass" name="pass"></td>
+                <p style="color:red;">
+                    Password must be at least 8 characters long and contain at least one 
+                    uppercase letter, one digit, and one special character. It must not 
+                    contain spaces.
+                </p>
+            </tr>
+            <tr>
+                <td><span style="color:red;">*</span>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><span style="color:red;">*</span>Phone:</td>
+                <td><input type="tel" name="phone"></td>
+            </tr>
+            <tr>
+                <td><span style="color:red;">*</span>Address:</td>
+                <td><textarea name="address" rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td><span style="color:red;">*</span>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="male">Male     
+                    <input type="radio" name="gender" value ="female">Female
+                </td>
+            </tr>
+            <tr>
+                <td><span style="color:red;">*</span>City:</td>
+                <td>
+                    <select name="city">
+                        <option value="">Select City</option>
+                        <option value="kolkata">Kolkata</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="mumbai">Mumbai</option>
+                        <option value="chennai">Chennai</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" name="hobby" value="cricket">Cricket
+                    <input type="checkbox" name="hobby" value="football">Football
+                    <input type="checkbox" name="hobby" value="music">Music
+                    <input type="checkbox" name="hobby" value="other">Other
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="text" id="other" style="display:none"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Submit"></td>
+            </tr>
+        </table>
+    </form>
+
+    
+</body>
+</html>

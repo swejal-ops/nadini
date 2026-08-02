@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<head>
+    <title>JavaScript Basics</title>
+     <script>
+        function add(){
+            var num1=parseInt(document.getElementById("t1").value);
+            var num2=parseInt(document.getElementById("t2").value);
+            var sum=num1+num2;
+        document.getElementById("res").innerHTML="Sum="+sum;
+        }
+    </script>
+</head>
+<body>
+    <h1>Sum of two numbers</h1>
+    <form>
+        <table>
+            <tr>
+                <td>First Number:</td>
+                <td><input type="text" id="t1"></td>
+            </tr>
+            
+            <tr>
+                <td>Second Number:</td>
+                <td><input type="text" id="t2"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="button" onclick="add()">Add</button></td>
+            </tr>
+        </table>
+    </form>
+    <h2 id="res"></h2>
+   
+</body>
+</html>

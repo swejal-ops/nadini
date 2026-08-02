@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>Javascript function</title>
+    </head>
+    <body>
+        <h1>Function with return value</h1>
+        <h3>A function can return a value using the return statement. 
+            The return statement ends function execution and specifies a value to be 
+            returned to the function caller.
+        </h3>
+        <script>
+            function addNumbers(a,b)
+            {
+                return a+b; //the function will return the sum of a and b to the caller
+            }
+            document.write("<b>hello</b>");
+            let m=addNumbers(4,8); //function call and storing the return value in variable m
+            document.write("<h3>the sum is="+m+"</h3>");
+            let n=addNumbers(3,2); //function call and storing the return value in variable n
+            document.write("<h3>the sum is="+n+"</h3>");
+            //we can also directly use the function call inside document.write without storing the return value in a variable
+            document.write("<h3>the sum is="+addNumbers(10,20)+"</h3>");
+        </script>
+    </body>
+</html>

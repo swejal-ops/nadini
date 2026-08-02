@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Palindrome Checker</title>
+</head>
+<body>
+
+    <h2>Palindrome string</h2>
+
+    <input type="text" id="textInput" placeholder="Enter a your string">
+    <button onclick="checkPalindrome()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkPalindrome() {
+
+            let str = document.getElementById("textInput").value;
+            let reversedString = str.split("").reverse().join("");
+
+            if (str === reversedString) {
+                document.getElementById("result").innerHTML =
+                    str + " is a Palindrome";
+            } 
+            else {
+                document.getElementById("result").innerHTML =
+                    str + " is not a Palindrome";
+            }
+        }
+    </script>
+
+</body>
+</html>

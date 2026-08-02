@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<head>
+    <title>Palindrome within range</title>
+</head>
+<body>
+
+    <h3> check for palindrome numbers within range using loop</h3>
+
+    <table>
+        <tr>
+            <td>Enter lower range:</td>
+            <td><input type="text" id="num1"></td>
+        </tr>
+
+        <tr>
+            <td>Enter upper range:</td>
+            <td><input type="text" id="num2"></td>
+        </tr>               
+
+
+        
+
+        <tr>
+            <td colspan="2">
+                <button onclick="check()">Check for Palindrome</button>
+            </td>
+        </tr>
+    </table>
+    <h2 id="one"></h2>
+
+
+    <script>
+
+        function check() {
+
+            let a = parseInt(document.getElementById("num1").value);
+            let b = parseInt(document.getElementById("num2").value);
+
+            if (a > b || a < 0 || b < 0) {
+                document.getElementById("one").innerHTML = "Invalid input";
+            }
+            else {
+
+                let result = "Palindrome numbers between " + a + " and " + b + " are:<br>";
+
+                for (let i = a; i <= b; i++) {
+
+                    let temp = i;
+                    let reverse = 0;
+
+                    while (temp > 0) {
+
+                        let digit = temp % 10;
+                        reverse = (reverse * 10) + digit;
+                        temp = Math.floor(temp / 10);
+                    }
+
+                    if (i === reverse) {
+                        result += i + "<br>";
+                    }
+                }
+
+                document.getElementById("one").innerHTML = result;
+            }
+        }
+    </script>
+
+</body>
+</html>

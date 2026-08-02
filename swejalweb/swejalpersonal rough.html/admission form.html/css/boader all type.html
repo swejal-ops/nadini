@@ -1,0 +1,81 @@
+border_all_types.html
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    p{
+        border-width: 5px;
+        border-color: blue;
+    }
+p.one {
+  border-style: solid;
+}
+
+p.two {
+  border-style: dashed;
+}
+
+p.three {
+  border-style: dotted;
+}
+
+p.four {
+  border-style: double;
+}
+
+p.five {
+  border-width:20px;
+  border-style: groove;
+}
+
+p.six {
+  border-style: ridge;
+}
+
+p.seven{
+    border-style: inset;
+}
+
+p.eight{
+    border-style: outset;
+}
+
+p.nine{
+    border-style: none;
+}
+
+p.ten{
+    border-style: hidden;
+}
+
+p.mix{
+    border-style: dotted dashed solid double; /*top right bottom left*/
+    border-width: 2px;
+}
+</style>
+</head>
+<body>
+
+<h2>The border-width Property</h2>
+<p>This property specifies the width of the four borders:</p>
+
+<p class="one">solid</p>
+<p class="two">dashed</p>
+<p class="three">dotted</p>
+<p class="four">double</p>
+<p class="five">groove</p>
+<p class="six">ridge</p>
+<p class="seven">inset</p>
+<p class="eight">outset</p>
+<p class="nine">none</p>
+<p class="ten">hidden</p>
+<p class="mix">mix</p>
+<p><b>Note:</b> The "border-width" property does not work if it is used alone. 
+Always specify the "border-style" property to set the borders first.</p>
+
+</body>
+</html>

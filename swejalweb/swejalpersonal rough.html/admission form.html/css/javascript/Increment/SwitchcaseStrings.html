@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+    <title>Switch Example</title>
+</head>
+<body>
+    <h3>Switch case with string value</h3>
+    <h1 id="one"></h1>
+    <script>
+        var a=parseInt(prompt("Enter a number:"));
+        var operation=prompt("Enter twice/thrice/square/cube:");
+        d="";
+        switch(operation)
+        {
+            case "twice": d="the twice of "+a+" is "+(a*2);
+                    break;
+            case "thrice": d="the thrice of "+a+" is "+(a*3);
+                    break;
+            case "square": d="the square of "+a+" is "+(a**2);
+                    break;
+            case "cube": d="the cube of "+a+" is "+(a**3);
+                    break;
+            default: d="Invalid choice";
+        }
+        document.getElementById("one").innerHTML=d;
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>Objects</title>
+</head>
+<body>
+	<script>
+        //Adding new property to an existing object
+	var employee={
+		firstName:"Puja",
+        lastName: "Singh",
+		Id:2215,
+		department:"marketing",
+		salary:30000,
+        fullName: function(){
+
+            return this.firstName + " " + this.lastName;
+        }
+	}
+
+    //Adding three new properties age, DA and HRA
+    employee.age=25;
+    employee.DA=employee.salary*0.7;
+    employee.HRA=employee.salary*0.3;
+
+    //Adding a method to calculate gross salary
+    employee.grossSalary=function(){
+        return this.salary + this.DA + this.HRA;
+    }
+
+	document.write("<h2>"+employee.fullName()+" is a "+employee.age+" years old employee who works for "+employee['department']+" department</h2>");
+    document.write("<h2>Her monthly basic salary is "+employee.salary+", DA is "+employee.DA+" and HRA is "+employee.HRA+"</h2>");
+    document.write("<h2>Her gross salary is "+employee.grossSalary()+"</h2>");
+	</script>
+</body>
+</html>

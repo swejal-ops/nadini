@@ -1,0 +1,40 @@
+div{
+    width: 100px;
+    height: 100px;
+    background: rgb(175, 51, 221);
+    position: relative;
+
+    animation-name: example;
+    animation-duration: 5s;      /* Correct: s, not sec */
+    animation-delay: 2s;          /* Correct: s, not sec */
+    animation-direction: alternate;
+    animation-iteration-count: 3;
+}
+
+@keyframes example{
+    0%{
+        background-color: green;
+        top: 0;
+        left: 0;
+    }
+    25%{
+        background-color: yellow;
+        top: 0;
+        left: 400px;
+    }
+    50%{
+        background-color: blue;
+        top: 300px;
+        left: 400px;   /* Added px */
+    }
+    75%{
+        background-color: pink;
+        top: 300px;    /* Added px */
+        left: 0;
+    }
+    100%{
+        background-color: orange;
+        top: 0;
+        left: 0;
+    }
+}

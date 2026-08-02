@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+div.parent {
+  width: 500px;
+  height: 400px;
+  background: lightgray;
+  border: 1px solid black;
+  position: relative;
+}
+div.child {
+  width: 100px;
+  height: 100px;
+  background: red;
+  animation-name: example;
+  animation-duration: 8s;
+  position: absolute;
+  top:0;
+  left:0;
+}
+@keyframes example {
+  0% {background-color: red;top:0;left:0;}
+  25% {background-color: blue;top:0;left:400px;}
+  50% {background-color: green;top:300px;left:400px;}
+  75% {background-color: orange;top:300px;left:0;}
+  100% {background-color: red;top:0;left:0;}
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation</h1>
+ <h3>An animation lets an element gradually change from one style to another.</h3>
+ <ul>
+    <li>Change the background-color of an element gradually from red to yellow, to green, to blue, and then back to red.</li>
+    <li>Move an element across the screen, from left to right, while changing its color from red to blue.</li>
+    <li>Change the size of an element from small to large, and then back to small.</li>
+ </ul>
+
+ <div class="parent"><div class="child"></div></div>
+
+
+
+
+</body>
+</html>

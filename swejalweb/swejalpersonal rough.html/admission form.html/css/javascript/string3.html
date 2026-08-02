@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<head>
+    <title>String Example</title>
+</head>
+<body>
+        <h1>String functions</h1>
+    <h3>substring() function extracts a part of a string and returns the extracted part in a new string.</h3>
+    <ul>
+    <li>The method takes 2 parameters: start position, and end position (end not included).</li>
+    <li>position index starts with 0.</li>
+    <li>If the end parameter is not provided, the method will slice out the rest of the string.</li>
+    <li>If a parameter is negative, it is treated as 0.</li>
+    <script>
+      var s="Antara Deb";
+      document.write("<h2>Displaying characters from index 2 through 5: "+s.substring(2,6)+"</h2>");
+      document.write("<h2>Displaying last three characters: "+s.substring(7)+"</h2>");
+    </script>
+</body>
+</html>

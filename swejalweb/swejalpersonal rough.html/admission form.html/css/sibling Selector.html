@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>adjacent sibling selector</title>
+<style>
+div + p
+{
+background-color:yellow;
+}
+</style>
+</head>
+<body>
+<h1>Combinators</h1>
+<h3>There are 4 combinators</h3>
+<ul>
+<li>descendant selector (symbol is space)</li>
+<li>child selector(symbol is >)</li>
+<li>adjacent sibling selector(symbol is +)</li>
+<li>general sibling selector(symbol is ~)</li>
+</ul>
+<div>
+<h1>This is a header</h1>
+<p>This is a paragraph</p>
+<span><p>This is a paragraph</p></span>
+
+</div>
+<p>paragraph outside div</p>
+<p>another paragraph outside div</p>
+
+
+</body>
+</html>

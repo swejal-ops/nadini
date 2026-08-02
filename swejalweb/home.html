@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pragati Smart Attendance</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #1b1b3a, #3b3b5f);
+    color:white;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#0d0d1a;
+}
+
+.logo{
+    background:white;
+    color:#0d0d1a;
+    padding:10px 20px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    font-size:16px;
+}
+
+.nav-links a.active{
+    border:2px solid #00cfff;
+    padding:5px 12px;
+    border-radius:6px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    background: linear-gradient(to right, #00cfff, #39ff14);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-size:16px;
+    background: linear-gradient(to right, red, blue);
+    cursor:pointer;
+}
+
+/* Features */
+.features{
+    background:black;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.features h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1b1b3a;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid rgba(0,255,255,0.3);
+    box-shadow:0 0 15px rgba(0,255,255,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(0,255,255,0.6);
+}
+
+.icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#ccc;
+    font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">PRAGATI</div>
+    <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#">Features</a>
+        <a href="#">How It Works</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Smart Automatic Attendance System</h1>
+    <p>Powered by Facial Recognition & Automation</p>
+    <button class="btn">Go to Features</button>
+</div>
+
+<!-- Features Section -->
+<div class="features">
+    <h2>Key Features</h2>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🧑‍💻</div>
+            <h3>Face Recognition</h3>
+            <p>Accurate, real-time identification of attendees.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Automated Logging</h3>
+            <p>No manual input — attendance is recorded instantly.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🖥️</div>
+            <h3>Secure & Tamper-proof</h3>
+            <p>Data integrity ensured with encrypted storage.</p>
+        </div>
+    </div>
+
+</div>
+
+<title>Features Section</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:white;
+    font-family: Arial, sans-serif;
+}
+
+/* Features Section */
+.features{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.features h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1b1b3a;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid rgba(0,255,255,0.4);
+    box-shadow:0 0 15px rgba(0,255,255,0.4);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(0,255,255,0.8);
+}
+
+.icon img{
+    width:60px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+.card p{
+    color:#ccc;
+    font-size:14px;
+}
+
+/* How It Works */
+.how-it-works{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.how-it-works h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.workflow img{
+    width:500px;
+    max-width:90%;
+    border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Features -->
+<section class="features">
+    <h2>Key Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">
+                <img src="face.png" alt="">
+            </div>
+            <h3>Face Recognition</h3>
+            <p>Accurate, real-time identification of attendees.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <img src="logging.png" alt="">
+            </div>
+            <h3>Automated Logging</h3>
+            <p>No manual input — attendance is recorded instantly.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <img src="secure.png" alt="">
+            </div>
+            <h3>Secure & Tamper-proof</h3>
+            <p>Data integrity ensured with encrypted storage.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- How It Works -->
+<section class="how-it-works">
+    <h2>How It Works</h2>
+
+    <div class="workflow">
+        <img src="workflow.png" alt="">
+    </div>
+</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How It Works</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:white;
+    font-family: Arial, sans-serif;
+}
+
+/* Section */
+.how-it-works{
+    text-align:center;
+    padding:80px 20px;
+}
+
+/* Heading */
+.how-it-works h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Image Box */
+.workflow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Image Style */
+.workflow img{
+    width:500px;
+    max-width:90%;
+    border-radius:12px;
+
+    /* Glow effect like screenshot */
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+    transition:0.3s;
+}
+
+/* Hover effect */
+.workflow img:hover{
+    transform:scale(1.05);
+    box-shadow: 0 0 30px rgba(0,255,255,0.6);
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="how-it-works">
+    <h2>How It Works</h2>
+
+    <div class="workflow">
+        <img src="workflow.png" alt="Workflow Diagram">
+    </div>
+</section>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Attendance</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #0a0a0a;
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 50px;
+        font-size: 40px;
+    }
+
+    /* Card Container */
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 40px;
+        flex-wrap: wrap;
+    }
+
+    /* Cards */
+    .card {
+        background: #1c1f2e;
+        padding: 30px;
+        width: 260px;
+        border-radius: 15px;
+        border: 2px solid rgba(0,255,255,0.4);
+        transition: 0.3s;
+        box-shadow: 0 0 10px rgba(0,255,255,0.2);
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 20px cyan;
+        border-color: cyan;
+    }
+
+    .card img {
+        width: 60px;
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+        margin: 10px 0;
+    }
+
+    .card p {
+        font-size: 14px;
+        color: #ccc;
+    }
+
+    /* Section spacing */
+    .section {
+        margin-top: 80px;
+    }
+
+    /* Flow box */
+    .flow-box {
+        margin: 40px auto;
+        width: 300px;
+        padding: 30px;
+        background: #000;
+        border-radius: 10px;
+    }
+
+    /* Start Button */
+    .start-btn {
+        background: #00bcd4;
+        color: black;
+        padding: 12px 30px;
+        border-radius: 25px;
+        border: none;
+        font-size: 18px;
+        cursor: pointer;
+        box-shadow: 0 0 10px #00bcd4;
+        transition: 0.3s;
+    }
+
+    .start-btn:hover {
+        box-shadow: 0 0 20px #00e5ff;
+    }
+
+    /* Flow step */
+    .step {
+        margin-top: 30px;
+        padding: 20px;
+        background: #f5d6a1;
+        color: black;
+        border-radius: 10px;
+        box-shadow: 0 0 15px orange;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <!-- Key Features -->
+    <h1>Key Features</h1>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://img.icons8.com/fluency/96/face-id.png">
+            <h3>Face Recognition</h3>
+            <p>Accurate, real-time identification of attendees.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/fluency/96/system-task.png">
+            <h3>Automated Logging</h3>
+            <p>No manual input — attendance is recorded instantly.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/fluency/96/security-checked.png">
+            <h3>Secure & Tamper-proof</h3>
+            <p>Data integrity ensured with encrypted storage.</p>
+        </div>
+    </div>
+
+
+</body>
+</html>
+</body>
+</html>
+
+</body>
+</html>
+</body>
+</html>

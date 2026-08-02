@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head>
+    <title>Switch Example</title>
+</head>
+<body>
+    <h3>There are two types of loop in javascript - 1.For, 2.While</h3>
+    <h3>For loop example to check for prime number</h3>
+   <table>
+    <tr>
+        <td>Enter a number:</td>
+        <td> <input type="text" id="num"></td>
+    </tr>
+    <tr>
+        <td colspan="2"><button onclick="check()">Check for Prime</button></td>
+    </tr>
+   </table>
+    <h1 id="one"></h1>
+    <script>
+        function check(){
+        c=0;
+       let a=document.getElementById("num").value;
+        for(let i=1;i<=a;i++)
+        {
+            if(a%i==0)
+            {
+                c++;
+                alert("Divisor: "+i);
+            }
+        }
+        if(c==2)
+        {
+            document.getElementById("one").innerHTML=a+" is a prime number";
+            //txt=a+" is a prime number";
+        }
+        else{
+            document.getElementById("one").innerHTML=a+" is not a prime number";
+          //  txt=a+" is not a prime number";
+        }
+        //document.getElementById("one").innerHTML=txt;
+    }
+    </script>
+</body>
+</html>

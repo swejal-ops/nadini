@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<head>
+    <title>Fibonacci</title>
+</head>
+<body>
+    <h3>Fibonacci Series</h3>
+
+    <script>
+        let n = parseInt(prompt("Enter number of terms:"));
+
+        let a = 0, b = 1;
+        let result = "";
+
+        for(let i = 1; i <= n; i++)
+        {
+            result += a + " ";
+            let next = a + b;
+            a = b;
+            b = next;
+        }
+
+        document.write("<h2>Fibonacci Series: " + result + "</h2>");
+    </script>
+</body>
+</html>

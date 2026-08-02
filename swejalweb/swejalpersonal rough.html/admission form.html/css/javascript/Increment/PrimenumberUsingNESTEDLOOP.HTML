@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<head>
+    <title>prime within range</title>
+</head>
+<body>
+    <h3>example to check for prime number within range using nested loop</h3>
+   <table>
+    <tr>
+        <td>Enter lower range:</td>
+        <td> <input type="text" id="num1"></td>
+    </tr>
+    <tr>
+        <td>Enter upper range:</td>
+        <td> <input type="text" id="num2"></td>
+    </tr>
+    <tr>
+        <td colspan="2"><button onclick="check()">Check for Prime</button></td>
+    </tr>
+   </table>
+    <h1 id="one"></h1>
+    <script>
+        function check(){
+       let a=parseInt(document.getElementById("num1").value);
+        let b=parseInt(document.getElementById("num2").value);
+        if(a>b || a<0 || b<0)
+        {
+            document.getElementById("one").innerHTML="Invalid input";
+            //return;
+        }
+        else{
+        let result="Prime numbers between "+a+" and "+b+" are: <br>";
+        for(let i=a;i<=b;i++)
+        {
+            let c=0;
+             for(let j=1;j<=i;j++)
+             {
+                 if(i%j==0)
+                 {
+                     c++;
+                 }
+             }
+             if(c==2)
+             {
+                 result+=i+" ";
+             }
+        }
+        document.getElementById("one").innerHTML=result;
+    }
+    }
+    </script> 
+</body>
+</html> 
+the two unstructered to get the most unculturred to  that it is the most undergraduating to the love of my life

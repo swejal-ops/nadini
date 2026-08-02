@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<head>
+    <title>JavaScript Events</title>
+</head>
+<body>
+    <h1>Event Handling</h1>
+        <h3>Events are actions that occur in the system you are programming, which the 
+            system tells you about so your code can respond to them. 
+            Examples of events include user interactions like clicks, mouse movements, key
+             presses, and form submissions.</h3>
+        <h3>In JavaScript, you can handle events using event listeners. An event listener is
+             a function that waits for a [] specific event to occur on an element and then 
+             executes a block of code in response.</h3>
+        <h3>Example of event handling using onclick event:</h3>        
+    <p id="p1">Swejal</p>
+    <h1 id="one">Tanushree</h1>
+    <button onclick="show()">Click Me</button>
+    <script>
+        function show(){
+        var p=document.getElementById("p1");
+        var text=p.innerHTML;
+        var h=document.getElementById("one");
+        h.innerHTML=text;
+    }
+    </script>
+</body>
+</html>      
+ html

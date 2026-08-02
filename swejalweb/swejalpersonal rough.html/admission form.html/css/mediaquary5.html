@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style> 
+body{
+    margin:0;
+    padding:0;
+}
+ul{
+    list-style-type: none;
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    background-color: #333;
+    display:flex;
+}
+
+ul li a{
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+ul li a:hover{
+    background-color: #111;
+}
+
+
+/* On screens that are 600px wide or less, menu will show vertically */
+@media screen and (max-width:600px) {
+    ul {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>Media Query</h1>
+<h2>Responsive layout</h2>
+<h3>Media Query is used to create responsive web designing</h3>
+<p>Resize the browser window to see the effect of media query.</p>
+
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Blog</a></li>
+</ul>
+</body>
+</html>

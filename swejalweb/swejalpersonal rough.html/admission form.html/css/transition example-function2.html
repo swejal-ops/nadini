@@ -1,0 +1,60 @@
+*transition-timing-function-example*
+
+<!DOCTYPE html>
+<head>
+    <title>Transition Example</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            transition-property: width;
+            transition-duration:2s;
+            /*transition-timing-function: linear;
+            */
+        }
+        div:hover {
+            width: 500px;
+        }
+        #linear {
+            /*transition-property: width;
+            transition-duration:2s;*/
+            transition-timing-function: linear;
+        }
+        #ease {
+            /*transition-property: width;
+            transition-duration:2s;*/
+            transition-timing-function: ease;
+        }
+        #ease-in {
+            /*transition-property: width;
+            transition-duration:2s;*/
+            transition-timing-function: ease-in;
+        }
+        #ease-out {
+            /*transition-property: width;
+            transition-duration:2s;*/
+            transition-timing-function: ease-out;
+        }
+        #ease-in-out {
+            /*transition-property: width;
+            transition-duration:2s;*/
+            transition-timing-function: ease-in-out;
+        }
+        </style>
+</head>
+<body>
+    <h1>The transition property</h1>
+<p>hover over each div to see transition effect with different transition timing functions</p>
+<div id="linear"></div>
+<br>
+<div id="ease"></div>
+<br>
+<div id="ease-in"></div>
+<br>
+<div id="ease-out"></div>
+<br>
+<div id="ease-in-out"></div>
+
+</body>
+</html>

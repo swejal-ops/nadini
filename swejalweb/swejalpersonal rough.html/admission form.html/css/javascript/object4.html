@@ -1,0 +1,22 @@
+<html>
+<head>
+<title>Objects</title>
+</head>
+<body>
+	<script>
+        //defining an object with a method to display full name
+	var employee={
+		firstName:"Puja",
+        lastName: "Singh",
+		Id:2215,
+		department:"marketing",
+		salary:13000000,
+        fullName: function(){
+            return this.firstName + " " + this.lastName; //this keyword is used to refer to the current object and access its properties
+        }
+			};
+			document.write("<h2>"+employee.fullName()+"</h2>");
+
+	</script>
+</body>
+</html>

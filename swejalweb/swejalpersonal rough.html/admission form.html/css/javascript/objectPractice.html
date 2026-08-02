@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Objects</title>
+</head>
+<body>
+	<script>
+    
+        
+      function Student(science,hindi,beng,eng,maths,rollnumber,name){ 
+        this.bengali=beng;
+        this.english=eng;
+        this.maths=maths;
+        this.science=science;
+        this.hindi=hindi;
+        this.rollnumber=rollnumber;
+        this.name=name;
+
+        this.total=function(){
+            return(this.bengali+this.english+this.maths,this.science+this.hindi);
+        }
+      }
+let stu1 = new Student(67,88,77,99,55,231001009026,"swejal singh");
+        document.write("<h2>Student details:</h2>");
+                document.write("Name: "+stu1.name+"<br>");
+                        document.write("rollnumber:"+stu1.rollnumber+"<br>")
+
+        document.write("Bengali: "+stu1.bengali+"<br>");
+        document.write("English: "+stu1.english+"<br>");
+        document.write("Maths: "+stu1.maths+"<br>");
+                document.write("Maths: "+stu1.hindi+"<br>");
+        document.write("Maths: "+stu1.science+"<br>");
+
+
+
+        document.write("Total marks: "+stu1.total()+"<br>");
+        document.write("<hr>");
+       
+	</script>
+</body>
+</html>

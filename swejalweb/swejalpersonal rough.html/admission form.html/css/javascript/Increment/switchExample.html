@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <title>Switch Example</title>
+</head>
+<body>
+        <h3>Switch case: It is a multiway branch system and can work with integer,
+                character and string value, it cannot work with float values.
+        </h3>
+        <h3>Example: Ask a day number and show corresponding day</h3>
+    <h1 id="one"></h1>
+    <script>
+        var day=parseInt(prompt("Enter a day number:"));
+        var d="";
+        switch(day) /*day is our switch variable*/
+        {
+            case 1: d="Sunday";
+                    break;
+            case 2: d="Monday";
+                    break;
+            case 3: d="Tuesday";
+                    break;
+            case 4: d="Wednesday";
+                    break;
+            case 5: d="Thursday";
+                    break;
+            case 6: d="Friday";
+                    break;
+            case 7: d="Saturday";
+                    break;
+            default: d="Invalid day number";
+        }
+        document.getElementById("one").innerHTML=d;
+    </script>
+</body>
+</html>

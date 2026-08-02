@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+<title>Function with argument and return</title>
+<script>
+function add(a,b)
+{
+    c=a+b;
+    return c;
+}
+function display()
+{
+    a=parseInt(document.getElementById('num1').value);
+    b=parseInt(document.getElementById('num2').value);
+    let c=add(a,b);
+    document.getElementById("result").innerHTML="The sum is "+c;
+}
+</script>
+</head>
+<body>
+    <h2>Function with arguments example</h2>
+    <h3>Sum of two numbers by calling add() and passing two numbers, got from the text boxes, as arguments</h3>
+Enter first number: <input type="text" id="num1"><br><br>
+Enter second number: <input type="text" id="num2"><br><br>
+<button onclick="display()">Add</button>
+<h2 id="result"></h2>
+</body>
+</html>

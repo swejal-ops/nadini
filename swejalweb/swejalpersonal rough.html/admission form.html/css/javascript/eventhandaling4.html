@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<head>
+    <title>HTML Form</title>
+</head>
+<body>
+    <h1>Event Handling</h1>
+    <h3>Example of onchange event</h3>
+
+    <form>
+        <label for="fnm">Enter First Name:</label><input type="text" id="t1" /><br>
+       <br>
+        <label>City:</label>
+        <!-- Here, the onchange event is used to trigger the alert when the user selects 
+         a city from the dropdown menu. 
+         this.value refers to the value of the selected option in the dropdown, 
+         which is passed to the alert function to display the selected city.
+        -->
+        <select name="city" id="city" onchange="alert('Your City: '+this.value);">
+                               <option value="select">--Select--</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Chennai">Chennai</option>
+                            </select><br><br>
+        <button type="button" onclick="go()">Click</button>
+    </form>
+    <h3 id="res"></h3>
+  <script>
+      function go(){
+        let name=document.getElementById("t1").value;
+        let city=document.getElementById("city").value;
+        document.getElementById("res").innerHTML=name+" lives in "+city;
+      }
+      </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<head>
+    <title>HTML Form</title>
+</head>
+<body>
+    <center>
+    <h2>Admission Form</h2>
+    <form>
+        <table>
+            <tr>
+                <td><label>Enter First Name:</label></td>
+                <td><input type="text" id="t1" /></td>
+            </tr>
+            <tr>
+                <td><label>Enter Last Name:</label></td>
+                <td><input type="text" id="t2" /></td>
+            </tr>
+            <tr>
+                <td><label>Enter your password:</label></td>
+                <td><input type="password" id="pass"/></td>
+            </tr>
+            <tr>
+                <td><label>Select Gender</label></td>
+                <td><input type="radio" name="gender" value="m">Male
+                    <input type="radio" name="gender" value="f">Female</td>
+                </tr>
+            <tr>
+                <td><label>Select Language:</label></td>
+                <td><input type="checkbox" name="lang" value="h">Hindi
+                    <input type="checkbox" name="lang" value="e">English
+                    <input type="checkbox" name="lang" value="b">Bengali</td>
+            </tr>
+            <tr>
+                <td><label>Address:</label></td>
+                <td><textarea rows="5" cols="20"></textarea></td>
+            </tr>
+            <tr>
+                <td><label>City:</label></td>
+                <td><select name="city">
+                        <option>Kolkata</option>
+                        <option>Delhi</option>
+                        <option>Mumbai</option>
+                        <option>Chennai</option>
+                    </select></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="button" value="Submit"></td>
+            </tr>
+        </table>
+    </form>
+    </center>
+</body>
+</html>
+

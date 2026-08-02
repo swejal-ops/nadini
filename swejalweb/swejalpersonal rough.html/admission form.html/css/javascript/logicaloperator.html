@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+<title>Logical Operators</title>
+</head>
+<body>
+<script>
+var a=3;
+var b=5;
+var c=3;
+var d=7;
+//Logical Operators(&&, ||, !)
+//&&(logical AND) operator returns true if both the operands are true, otherwise it returns false.
+//||(logical OR) operator returns true if either of the operands is true, otherwise it returns
+//false. If both operands are true, it returns true.
+//! (logical NOT) operator returns false if the operand is true, otherwise it returns true.
+//Logical ! is a unary operator and && and || are binary operators.
+
+document.write("a>b && a==c => "+(a>b && a==c)+"<br>");   //false
+document.write("d>a && b<d => "+(d>a && b<d)+"<br>");     //true
+document.write("b>=c || a<c => "+(b>=c || a<c)+"<br>");   //true
+document.write("a>c || b>d => "+(a>c || b>d)+"<br>");     //false
+document.write("!(d > b) => "+(!(d>b))+"<br>");           //false
+document.write("!(a!=c) => "+(!(a!=c))+"<br>");           //true
+document.write("a&&b => "+(a&&b)+"<br>");                 //5 (if both a and b are non-zero, it returns the value of the second operand)
+document.write("b&&0 => "+(b&&0)+"<br>");                 //0 (if any one of the operands is zero, && will returns 0)
+document.write("a&&c => "+(0&&c)+"<br>");                 //0
+document.write("a||b => "+(a||b)+"<br>");                 //3 (if both a and b are non-zero, it returns the value of the first operand)
+document.write("0||a => "+(0||a)+"<br>");                 //3 (if any one of the operands is non-zero, || will returns the value of the non-zero operand)
+
+</script>
+</body>
+</html>

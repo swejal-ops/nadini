@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+    <title>Switch Example</title>
+</head>
+<body>
+    <h3>Fall through in switch case: absence of break statement in case block leads
+        to fall through, in such case control will jump to next case block automatically
+        after having a matching case
+    </h3>
+    <h3>Accept a character and check for vowel consonant</h3>
+    <h1 id="one"></h1>
+    <script>
+        var c=prompt("Enter a character:");
+        d="";
+        if(c>='A' && c<='Z' || c>='a' && c<='z')
+        {
+        switch(c)
+        {
+            case 'A':
+            case 'E':
+            case 'I': 
+            case 'O':
+            case 'U':
+            case 'a':
+            case 'e':
+            case 'i':
+            case 'o':
+            case 'u':d="Vowel";
+                    break;
+            default: d="Consonant";
+        }
+    }
+    else{
+        d="Not an alphabet";
+    }
+        document.getElementById("one").innerHTML=d;
+    </script>
+</body>
+</html>

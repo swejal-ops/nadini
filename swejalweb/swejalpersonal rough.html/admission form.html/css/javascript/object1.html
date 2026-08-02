@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<head>
+    <title>Object Example</title>
+</head>
+<body>
+    <script>
+        //defining an object and displaying each property using dot notation
+        var mob={
+            brand: "Samsung",
+            year: 2024,
+            colour: "black",
+            RAM: 8,
+            storage: 128,
+            dual_cam: true 
+        };
+        document.write("<h2>Brand name: "+mob.brand+"</h2>");
+        document.write("<h2>Year of manufacturing: "+mob.year+"</h2>");
+        document.write("<h2>Colour: "+mob.colour+"</h2>");
+        document.write("<h2>RAM "+mob.RAM+"</h2>");
+        document.write("<h2>Storage: "+mob.storage+"</h2>");
+        document.write("<h2>Dual Camera? "+(mob.dual_cam==true?"Yes":"No")+"</h2>");
+    </script>
+</body>
+</html>

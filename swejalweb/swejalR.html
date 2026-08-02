@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admission Form</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+}
+
+fieldset{
+    border:1px solid rgb(26,104,230);
+    padding:20px;
+    margin-bottom:25px;
+}
+
+legend{
+    border:1px solid rgb(26,104,230);
+    padding:5px 12px;
+    font-weight:bold;
+}
+
+label{
+    display:block;
+    margin-top:12px;   /* space above label */
+    margin-bottom:4px; /* space below label */
+}
+
+input, select{
+    padding:6px;
+    margin-bottom:10px; /* space between inputs */
+    min-width:220px;
+}
+
+.name-row input{
+    margin-right:8px;
+}
+</style>
+
+</head>
+<body>
+
+<p><b>Note:</b> Required fields are marked with <span style="color:red">*</span></p>
+
+<form>
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Desired Course *</label>
+<select>
+<option>Select Course</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Tech</option>
+</select>
+
+<label>Student Name *</label>
+<div class="name-row">
+<input type="text" placeholder="First Name">
+<input type="text" placeholder="Middle Name">
+<input type="text" placeholder="Last Name">
+</div>
+
+<label>Address *</label>
+<input type="text" style="width:350px;">
+
+<label>District *</label>
+<input type="text">
+
+<label>Gender</label>
+<select>
+<option>M</option>
+<option>F</option>
+</select>
+
+<label>Date of Birth</label>
+<input type="text" placeholder="DD/MM/YYYY">
+
+<label>Country *</label>
+<input type="text">
+
+<label>Mobile *</label>
+<input type="text">
+
+<label>Email *</label>
+<input type="email">
+
+<label>Admission Category *</label>
+<select>
+<option>Direct Admission</option>
+<option>Management Quota</option>
+</select>
+
+</fieldset>
+
+<input type="submit" value="Submit Form">
+
+</form>
+
+</body>
+</html>

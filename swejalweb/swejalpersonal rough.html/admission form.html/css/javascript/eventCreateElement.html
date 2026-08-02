@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<head>
+    <title>Create Element</title>
+    <style>
+        #container{
+            width: 300px;
+            height: 200px;
+            background-color: lightgreen;
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Creating an Element</h1>
+    <button onclick="createDivPara()">Create Paragraph(Div)</button>
+    <button onclick="createBodyPara()">Create Paragraph(Body)</button>
+    <div id="container">
+        <p>This is a paragraph</p>
+    </div>
+    <script>
+        function createDivPara(){
+            var newElement = document.createElement("p");
+            newElement.innerHTML = "This is a new element created by JavaScript.";
+            document.getElementById("container").appendChild(newElement);
+        }
+        
+        function createBodyPara(){
+            var newElement = document.createElement("p");
+            newElement.innerHTML = "This paragraph is placed at the end of the body.";
+            newElement.style.color = "blue";
+            document.body.appendChild(newElement);
+        }
+    </script>
+    </body>
+    </html>

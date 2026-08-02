@@ -1,0 +1,48 @@
+<html>
+<head>
+<title>Objects</title>
+</head>
+<body>
+	<script>
+        //Working with multiple objects using constructor function with new keyword
+      //constructor: a special function used to create and initialize objects. 
+      // It serves as a blueprint for creating multiple objects with similar properties 
+      // and methods.
+        
+//constructor function
+
+      function Student(roll,name,beng,eng,maths){ 
+        this.roll=roll;
+        this.name=name;
+        this.bengali=beng;
+        this.english=eng;
+        this.maths=maths;
+        this.total=function(){
+            return(this.bengali+this.english+this.maths);
+        }
+      }
+
+      //creating 1st object
+
+      var stu1=new Student(12,'Hritika',78,89,95);
+        document.write("<h2>Student 1 details:</h2>");
+        document.write("Roll no: "+stu1.roll+"<br>");
+        document.write("Name: "+stu1.name+"<br>");
+        document.write("Bengali: "+stu1.bengali+"<br>");
+        document.write("English: "+stu1.english+"<br>");
+        document.write("Maths: "+stu1.maths+"<br>");
+        document.write("Total marks: "+stu1.total()+"<br>");
+        document.write("<hr>");
+        //creating 2nd object
+
+        var stu2=new Student(15,'Dibyendu',88,79,85);
+        document.write("<h2>Student 2 details:</h2>");
+        document.write("Roll no: "+stu2.roll+"<br>");
+        document.write("Name: "+stu2.name+"<br>");
+        document.write("Bengali: "+stu2.bengali+"<br>");
+        document.write("English: "+stu2.english+"<br>");
+        document.write("Maths: "+stu2.maths+"<br>");
+        document.write("Total marks: "+stu2.total()+"<br>");
+	</script>
+</body>
+</html>

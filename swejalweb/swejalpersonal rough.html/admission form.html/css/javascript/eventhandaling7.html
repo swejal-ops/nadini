@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<head>
+    <title>Javascript example</title>
+    <style>
+        #div1 {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+        }
+        </style>
+    <script>
+        function show_hide() {
+            var x = document.getElementById("div1");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+
+            }
+        }
+        </script>
+</head>
+
+<body>
+    <h2>Handling CSS using javascript</h2>
+
+    <button type="button" onclick="show_hide()">Show Hide</button><br><br>
+    <div id="div1" style="display:none;"></div>
+</body>
+</html>

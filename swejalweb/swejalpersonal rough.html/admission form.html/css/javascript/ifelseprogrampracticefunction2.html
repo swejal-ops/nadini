@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Marks</title>
+
+    <script>
+        function checkMarks(percentage)
+        {
+            if (percentage >= 40) {
+                document.getElementById("result").innerHTML = "pass";
+            } else {
+                document.getElementById("result").innerHTML = "Fail";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    Enter your marks:
+    <input type="text" id="percentage"><br><br>
+    <button onclick="checkMarks(parseInt(document.getElementById('percentage').value))">Check Marks</button>
+    <h2 id="result"></h2>
+
+</body>
+</html>  

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <style>
+    div.relative{
+        position: relative;
+        width: 600px;
+        height: 500px ;
+        border: 5px solid #73AD;
+        background-image:url("wallpere.png");
+    }
+div.absolute{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border: 4px solid rgb(140, 31, 31);
+
+}
+#one{
+    bottom: 0px;
+    right: 0;
+
+}
+#two{
+    top: 0px;
+    left: 0;
+
+}
+#three{
+    top: 0px;
+    right: 0;
+
+}
+#four{
+    bottom: 0px;
+    left: 0;
+
+}
+#five{
+    top: 50%;
+    left: 50%;
+    margin-top: -100px;
+    margin-left: -80px;
+}
+
+div img{
+    width: 100%;
+    height: 100%;
+}
+
+ </style>
+
+</head>
+<center>
+<body>
+    <div class="relative">
+    <div class="absolute" id="one">
+  <img src="swejalphoto.jpeg">
+
+    </div>
+    <div class="absolute" id="two">
+ <img src="swejalphoto.jpeg">
+    </div>
+    <div class="absolute" id="three">
+ <img src="swejalphoto.jpeg">
+    </div>
+    <div class="absolute" id="four">
+ <img src="swejalphoto.jpeg">
+    </div>
+    <div class="absolute" id="five">
+         <img src="swejalphoto.jpeg">
+
+    </div>
+    </div>
+
+    
+</body></center>
+</html>

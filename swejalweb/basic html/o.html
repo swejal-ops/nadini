@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+}
+
+div{
+    width:100px;
+    height:100px;
+    background:hotpink;
+    position:relative;
+
+
+
+    animation: moveRotate 8s linear infinite;
+}
+
+@keyframes moveRotate{
+    0%{
+        top:0;
+        left:0;
+        
+        background:red;
+    }
+
+    25%{
+        top:0;
+        left:calc(100vw - 100px);
+  
+        background:blue;
+    }
+
+    50%{
+        top:calc(100vh - 100px);
+        left:calc(100vw - 100px);
+    
+        background:green;
+    }
+
+    75%{
+        top:calc(100vh - 100px);
+        left:0;
+
+        background:orange;
+    }
+
+    100%{
+        top:0;
+        left:0;
+
+        background:red;
+    }
+}
+</style>
+</head>
+<body>
+    <div>Nandani</div>
+</body>
+</html>

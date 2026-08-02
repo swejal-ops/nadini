@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<head>
+    <title>HTML Form</title>
+    <script>
+        function test()
+        {
+            let a=document.getElementById("ct").value;
+            alert("you have selected "+a);
+        }
+        function getTime()
+        {
+            document.getElementById("p1").innerHTML=Date();
+        }
+    </script>
+    <style>
+        #one{
+            height:200px;
+            width:200px;
+            background-color: antiquewhite;
+            border:2px solid red;
+            padding:20px;
+        }
+    </style>
+</head>
+<body onload="alert('page has been loaded');">
+    <form method="get">
+        <label for="fnm">Enter First Name:</label><input type="text" id="t1" value="Aradhya Gupta" /><br>
+
+        <label>City:</label><select name="city" id="ct" onchange="test()">
+                                <option>--Select--</option>
+                                <option>Kolkata</option>
+                                <option>Delhi</option>
+                                <option>Mumbai</option>
+                                <option>Chennai</option>
+                            </select><br>
+        <button onclick="alert('hello');">Click</button>
+    </form>
+    <p onclick="this.style.backgroundColor='yellow';">this is a paragraph</p>
+    <div id="one" onmouseover="this.innerHTML='mouse over event fired'" 
+    onmouseout="this.innerHTML='mouse out event fired'">Hover over me</div>
+
+    <p id="p1"></p>
+    <button type="button" onclick="getTime()">Show Time</button>
+    <br><br>
+    <p>Enter your Name:</p>
+    <input type="text" id="t1" placeholder="Type your name here" 
+            onfocus="this.style.backgroundColor='yellow'" 
+            onblur="this.style.backgroundColor='cyan'"
+            onkeydown="this.style.textTransform='uppercase'"
+            onkeyup="this.style.color='red'">
+</body>
+</html>

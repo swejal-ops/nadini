@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+
+div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  animation-name: example;
+  animation-duration: 5s;
+  position:relative;
+  animation-iteration-count: 4;
+  animation-delay: 1s;
+  animation-direction: alternate; /*possible values are normal, reverse, alternate, alternate-reverse*/
+}
+@keyframes example {
+  0%{background-color: red;top:0px;left:0px;}
+  25%{background-color: yellow;top:0px;left:200px;}
+  50%{background-color: blue;top:200px;left:200px;}
+  75%{background-color: green;top:200px;left:0px;}
+  100% {background-color: red;top:0px;left:0px;}
+
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation</h1>
+ <h3>An animation lets an element gradually change from one style to another.</h3>
+ <ul>
+    <li>Change the background-color of an element gradually from red to yellow, to green, to blue, and then back to red.</li>
+    <li>Move an element across the screen, from left to right, while changing its color from red to blue.</li>
+    <li>Change the size of an element from small to large, and then back to small.</li>
+ </ul>
+
+
+<div></div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>checkshapes</title>
+
+    <script>
+        function checkshapes(len1, len2)
+        {
+            if (len1 === len2) {
+                document.getElementById("result").innerHTML = "Square";
+            } else {
+                document.getElementById("result").innerHTML = "Rectangle";
+            }
+        }
+    </script>
+</head>
+
+<body>
+    Enter first length: <input type="text" id="len1"><br><br>
+     Enter second length: <input type="text" id="len2"><br><br>
+      <button onclick="checkshapes(parseInt(document.getElementById('len1').value),
+      parseInt(document.getElementById('len2').value))">checkshape</button>
+
+
+    <h2 id="result"></h2>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head>
+    <title>Javascript example</title>
+<script>
+    let a=parseInt(prompt("Enter first number:"));
+    let b=parseInt(prompt("Enter second number:"));
+ function add(){
+    let c=a+b;
+    document.getElementById("p1").innerHTML="The sum of "+a+" and "+b+" is "+c;
+ }
+ function minus(){
+    let c=a-b;
+    document.getElementById("p1").innerHTML="The diifference of "+a+" and "+b+" is "+c;
+    
+ }
+function mult(){
+    let c=a*b;
+    document.getElementById("p1").innerHTML="The product of "+a+" and "+b+" is "+c;
+ 
+}
+function div(){
+    let c=a/b;
+    document.getElementById("p1").innerHTML="The division result  of "+a+" and "+b+" is "+c;
+ 
+}
+function rem(){
+    let c=a%b;
+    document.getElementById("p1").innerHTML="The remainder of "+a+" and "+b+" is "+c;
+ 
+}
+</script>
+</head>
+<body>
+    <h2>Calculator</h2>
+    <p id="p1"></p>
+
+    <button type="button" onclick="add()">Sum</button>
+    <button type="button" onclick="minus()">Difference</button>
+    <button type="button" onclick="mult()">Product</button>
+    <button type="button" onclick="div()">Division</button>
+    <button type="button" onclick="rem()">Remainder</button>
+</body>
+</html>
